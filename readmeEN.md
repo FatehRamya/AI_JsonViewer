@@ -1,8 +1,12 @@
 # AI_JsonViewer
 
-**Your Personal AI Chat Archive — runs entirely in your browser.**
+<div align="center">
 
-AI_JsonViewer is a web application that imports, organizes, and archives your AI conversations from platforms like ChatGPT, Claude, Gemini, and more. No server, no accounts, no data leaves your device.
+**Your Personal AI Chat Archive — Runs Entirely in Your Browser**
+
+<img width="2560" height="1600" alt="Screenshot 1" src="https://github.com/user-attachments/assets/5afdd849-d0a2-4f4a-a747-f760b109e155" />
+
+</div>
 
 ---
 
@@ -14,11 +18,15 @@ AI_JsonViewer is a web application that imports, organizes, and archives your AI
 - Manual platform override option
 - Multi-file import support
 
+<img width="2560" height="1600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/63180cc6-09d5-49f0-b6b2-f985ac4bad84" />
+
 ### 🗂️ Organization
 - Nested folder structure
 - Colored tags for conversations
 - Pin important conversations
 - Full-text search across all content
+
+<img width="2560" height="1600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/dada9919-ac17-47f1-b672-3e7279aa82cc" />
 
 ### 💬 Conversation Tools
 - Beautiful chat bubble interface
@@ -28,6 +36,10 @@ AI_JsonViewer is a web application that imports, organizes, and archives your AI
 - Star ratings (1–5)
 - Sticky notes per conversation
 - Auto-collapse long messages
+
+<img width="2560" height="1600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/c688f372-3a58-4813-b632-47349e00ce06" />
+
+<img width="2560" height="1600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/062fe6b3-aa62-40c6-abd9-1b6ddbec04be" />
 
 ### 📤 Export Options
 - Markdown
@@ -45,6 +57,10 @@ AI_JsonViewer is a web application that imports, organizes, and archives your AI
 - Hourly activity heatmap
 - Conversation statistics
 
+<img width="2560" height="1600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/c0a4154d-74a0-4f92-8f62-0168c4fa27dc" />
+
+<img width="2560" height="1600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/641404af-c335-4d4d-90af-a181b27836ac" />
+
 ### 🔐 Privacy & Security
 - All data stored locally (LocalStorage)
 - App-wide password lock
@@ -59,6 +75,10 @@ AI_JsonViewer is a web application that imports, organizes, and archives your AI
 - Adjustable font size and line spacing
 - Custom background images
 
+<img width="2560" height="1600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/9ba8e8ad-d6dd-4cef-a630-a6464b1b6d71" />
+
+<img width="2560" height="1600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/c95b1d38-21d8-4c63-9426-896267de71d5" />
+
 ### ⚡ Productivity
 - Built-in Pomodoro timer
 - Focus mode for distraction-free reading
@@ -69,6 +89,12 @@ AI_JsonViewer is a web application that imports, organizes, and archives your AI
 - Prompt library
 - Keyboard shortcuts
 - RTL/LTR language support
+
+<img width="2560" height="1600" alt="Screenshot 10" src="https://github.com/user-attachments/assets/6befac7d-dace-4e03-92b5-864a6e06637f" />
+
+<img width="2560" height="1600" alt="Screenshot 11" src="https://github.com/user-attachments/assets/6be23a02-7bac-4cfc-9791-a819cac473cc" />
+
+<img width="2560" height="1600" alt="Screenshot 12" src="https://github.com/user-attachments/assets/4cf6558e-8f6c-44a2-85a4-6f5b2b049c83" />
 
 ---
 
@@ -206,4 +232,10 @@ Contributions are welcome! Areas that need help:
 
 ---
 
+<div align="center">
+
 **Made with ❤️ for Dreamers**
+
+📄 **[README بالعربية](https://github.com/FatehRamya/AI_JsonViewer/blob/main/README.md)**
+
+</div>
