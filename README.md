@@ -1,5 +1,5 @@
 # AI_JsonViewer — أرشيف محادثات الذكاء الاصطناعي
-# readme in English readmeEN.md
+# readme in English https://github.com/FatehRamya/AI_JsonViewer/blob/9224108423dd2be6a6d7e282dca1f0957ff9f556/readmeEN.md
 
 ## مقدمة
 
