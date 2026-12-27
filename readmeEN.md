@@ -1,66 +1,35 @@
-# AI_JsonViewer — Your Personal AI Chat Archive
+# AI_JsonViewer
 
-## Introduction
+**Your Personal AI Chat Archive — runs entirely in your browser.**
 
-As AI tools like ChatGPT, Claude, Gemini, DeepSeek, and Qwen become part of our daily workflow, our conversations with these models accumulate valuable knowledge — ideas, code snippets, analyses, and important texts. The problem? These conversations are locked inside their platforms, with no easy way to organize, search, or revisit them.
-
-**AI_JsonViewer** solves this problem. It's a web application that acts as a complete personal archive for your AI conversations, running entirely in your browser — no server, no external database, no accounts needed.
+AI_JsonViewer is a web application that imports, organizes, and archives your AI conversations from platforms like ChatGPT, Claude, Gemini, and more. No server, no accounts, no data leaves your device.
 
 ---
 
-## The Core Idea
+## ✨ Features
 
-The app imports JSON files exported from AI platforms and transforms them into organized, browsable, editable conversations. Everything is stored locally in your browser (LocalStorage), so your data remains yours and yours alone.
+### 📥 Smart Import
+- Automatic platform detection (ChatGPT, Claude, ChatGLM, Qwen, Mistral, generic formats)
+- Import preview with conversation count and titles
+- Manual platform override option
+- Multi-file import support
 
-### Supported Platforms
+### 🗂️ Organization
+- Nested folder structure
+- Colored tags for conversations
+- Pin important conversations
+- Full-text search across all content
 
-The app automatically detects JSON file formats from major platforms:
-
-| Platform | Detection Method |
-|---|---|
-| **ChatGPT** | Via the `mapping` tree structure |
-| **Claude** | Via the `sender` field and content structure |
-| **ChatGLM** | Via `current_message_id` and `parent_id` chain |
-| **Qwen** | Via sequential message structure |
-| **Mistral** | Via simple `messages` array |
-| **DeepSeek** | Under development |
-| **Generic format** | Any `{role, content}` message array |
-
----
-
-## Key Features
-
-### 📥 Smart Import with Preview
-
-When you import a JSON file, the app shows a preview window displaying:
-- The detected platform
-- Number of conversations and messages
-- Titles of the first conversations
-
-You can either confirm the import or manually change the platform if the automatic detection isn't accurate.
-
-### 🗂️ Comprehensive Organization
-
-- **Nested folders**: Create a tree structure to organize your conversations
-- **Tags**: Add colored tags to each conversation
-- **Pinning**: Pin important conversations to the top
-- **Instant search**: Search through titles and content
-
-### 💬 Conversation Viewing & Editing
-
+### 💬 Conversation Tools
 - Beautiful chat bubble interface
-- **Edit messages**: Manually modify any message
-- **Add messages**: Insert new messages into conversations
-- **Delete messages**: Remove specific messages
-- **Color-code messages**: Highlight messages for easy review
-- **Reactions**: Add emoji reactions to messages
-- **Star ratings**: Rate conversations from 1 to 5
-- **Sticky notes**: Attach notes to conversations
-- **Auto-collapse**: Long messages collapse automatically with expand button
+- Edit, add, or delete messages
+- Color-code individual messages
+- Emoji reactions
+- Star ratings (1–5)
+- Sticky notes per conversation
+- Auto-collapse long messages
 
-### 📤 Multi-Format Export
-
-Export any conversation in multiple formats:
+### 📤 Export Options
 - Markdown
 - Joplin
 - JSON
@@ -69,75 +38,172 @@ Export any conversation in multiple formats:
 - PDF (via print)
 - Share as text or file
 
-### 📊 Analytics & Charts
+### 📊 Analytics
+- GitHub-style activity heatmap
+- 30-day activity chart
+- Message distribution (user vs assistant)
+- Hourly activity heatmap
+- Conversation statistics
 
-- **Activity heatmap**: GitHub-style contribution graph
-- **Charts**: 30-day activity, message distribution, hourly activity
-- **Statistics**: Conversation count, message count, word count
-- **Timeline view**: See conversations as a chronological timeline
+### 🔐 Privacy & Security
+- All data stored locally (LocalStorage)
+- App-wide password lock
+- Per-conversation locks
+- No external servers or tracking
 
-### 🔐 Security & Privacy
+### 🎨 Customization
+- 10 built-in themes (Dark, Light, AMOLED, Sepia, Nord, Dracula, Solarized, Gruvbox, Tokyo Night, Pixel)
+- Theme editor with color picker
+- Custom CSS support
+- Arabic & English fonts (Cairo, Amiri, Inter, JetBrains Mono, and more)
+- Adjustable font size and line spacing
+- Custom background images
 
-- **App lock**: Password-protect access (with clear warning that data is stored in plain text)
-- **Per-conversation lock**: Lock sensitive conversations individually
-- **Fully local**: Nothing ever leaves your device
-
-### 🎨 Extensive Customization
-
-- **Multiple themes**: Dark, Light, AMOLED, Sepia, Nord, Dracula, Solarized, Gruvbox, Tokyo Night, and a retro Pixel theme
-- **Theme editor**: Create your own custom themes with a built-in editor
-- **Arabic fonts**: Cairo, Amiri, Scheherazade, Noto Naskh, Noto Kufi
-- **Font size & spacing**: Fine-grained control
-- **Custom backgrounds**: Set your own background image
-- **Custom CSS**: Add any CSS you want
-
-### ⚡ Additional Features
-
-- **Pomodoro timer**: Built-in productivity timer in the top bar
-- **Focus mode**: Hide everything except the conversation
-- **Quick Switcher**: Jump between conversations fast (Ctrl+K)
-- **Undo/Redo**: Full history support
-- **Trash bin**: Recover deleted conversations
-- **Duplicate detection**: Find and merge duplicate conversations
-- **Prompt library**: Save your favorite prompts for quick access
-- **RTL/LTR support**: Full Arabic interface with English toggle
-- **Keyboard shortcuts**: Ctrl+K for quick switch, Ctrl+F for search, and more
+### ⚡ Productivity
+- Built-in Pomodoro timer
+- Focus mode for distraction-free reading
+- Quick Switcher (Ctrl+K)
+- Undo/Redo support
+- Trash bin with recovery
+- Duplicate detection
+- Prompt library
+- Keyboard shortcuts
+- RTL/LTR language support
 
 ---
 
-## Technical Stack
+## 🚀 Getting Started
 
-Built with standard web technologies:
+### Option 1: Open Directly
+Simply open `index.html` in any modern browser.
+
+### Option 2: Serve Locally (Recommended)
+```bash
+# Using Python
+python -m http.server 8000
+
+# Using Node.js
+npx serve .
+
+# Using PHP
+php -S localhost:8000
+```
+
+Then visit `http://localhost:8000` in your browser.
+
+---
+
+## 📁 Project Structure
+
+```
+├── index.html          # Main HTML file
+├── css/
+│   ├── base.css        # Variables & resets
+│   ├── layout.css      # App layout & sidebar
+│   ├── components.css  # UI components
+│   ├── responsive.css  # Media queries & mobile
+│   └── pixel.css       # Retro pixel theme
+└── js/
+    ├── main.js         # App entry point & routing
+    ├── state.js        # State management & persistence
+    ├── conversations.js # Conversation operations
+    ├── folders.js      # Folder management
+    ├── markdown.js     # Markdown renderer
+    ├── helpers.js      # Utility functions
+    ├── icons.js        # Icon system
+    ├── adapters/       # Platform-specific parsers
+    │   ├── index.js    # Adapter registry
+    │   ├── chatgpt.js  # ChatGPT format
+    │   ├── claude.js   # Claude format
+    │   ├── chatglm.js  # ChatGLM format
+    │   ├── qwen.js     # Qwen format
+    │   ├── mistral.js  # Mistral format
+    │   ├── deepseek.js # DeepSeek (WIP)
+    │   ├── general.js  # Generic format
+    │   └── utils.js    # Shared adapter utilities
+    ├── features/       # Feature modules
+    │   ├── analytics.js
+    │   ├── charts.js
+    │   ├── pomodoro.js
+    │   ├── security.js
+    │   └── theme-editor.js
+    ├── ui/             # UI components
+    │   ├── modals.js
+    │   ├── pickers.js
+    │   └── sidebar.js
+    └── views/          # Page views
+        ├── chat.js
+        ├── folder.js
+        ├── home.js
+        └── tasks.js
+```
+
+---
+
+## ⌨️ Keyboard Shortcuts
+
+| Shortcut | Action |
+|---|---|
+| `Ctrl+K` | Quick Switcher |
+| `Ctrl+F` | Search |
+| `Ctrl+H` | Go Home |
+| `Ctrl+Z` | Undo |
+| `Ctrl+Y` | Redo |
+| `Ctrl+Shift+T` | New Task |
+| `Ctrl+B` | Toggle Sidebar |
+| `Esc` | Close Modal |
+
+---
+
+## 🌐 Supported Platforms
+
+| Platform | Status |
+|---|---|
+| ChatGPT | ✅ Supported |
+| Claude | ✅ Supported |
+| ChatGLM | ✅ Supported |
+| Qwen | ✅ Supported |
+| Mistral | ✅ Supported |
+| DeepSeek | 🚧 In Progress |
+| Generic JSON | ✅ Supported |
+
+---
+
+## 🔒 Privacy Notice
+
+- **All data is stored locally** in your browser's LocalStorage
+- No data is sent to any external server
+- The app lock prevents casual access through the UI only
+- Data is stored in plain text and can be accessed via browser developer tools
+- For sensitive data, consider using browser profiles or encryption tools
+
+---
+
+## 🛠️ Tech Stack
 
 - **Pure HTML/CSS/JavaScript** — no frameworks
-- **ES Modules** for organized code structure
+- **ES Modules** for modular architecture
 - **Canvas API** for charts
 - **Web Crypto API** for password hashing
-- **LocalStorage** for local data persistence
 - **Web Speech API** for voice input
-- **CSS Variables** for dynamic theming
-
-The codebase follows a modular architecture:
-```
-js/
-├── adapters/     # Platform-specific converters
-├── features/     # Analytics, charts, pomodoro, security
-├── ui/           # Modals, pickers, sidebar
-├── views/        # Chat, folder, home, tasks views
-└── main.js       # Application entry point
-```
+- **LocalStorage** for data persistence
 
 ---
 
-## Getting Started
+## 📝 License
 
-1. Open `index.html` in your browser
-2. Click **"📥 Import"** and select a JSON file from your AI platform
-3. Review the preview and click **"✅ Import"**
-4. Start organizing and browsing!
+This project is open source and available for personal use.
 
 ---
 
-## Conclusion
+## 🤝 Contributing
 
-**AI_JsonViewer** is more than just a file viewer — it's a complete personal library for your AI conversations. It combines ease of use with powerful features while respecting your privacy by keeping everything local on your device. Whether you're a developer saving useful code, a researcher storing analyses, or anyone who uses AI tools extensively — this app was built for you.
+Contributions are welcome! Areas that need help:
+- DeepSeek adapter implementation
+- Additional platform adapters
+- UI/UX improvements
+- Bug fixes and optimizations
+
+---
+
+**Made with ❤️ for Dreamers**
