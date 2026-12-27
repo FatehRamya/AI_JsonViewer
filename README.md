@@ -1,8 +1,12 @@
 # AI_JsonViewer
 
-**أرشيفك الشخصي لمحادثات الذكاء الاصطناعي — يعمل بالكامل في متصفحك.**
+<div align="center">
 
-AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محادثاتك مع منصات الذكاء الاصطناعي مثل ChatGPT وClaude وGemini وغيرها. لا يحتاج لخادم، لا يحتاج لحسابات، ولا تغادر بياناتك جهازك أبداً.
+**أرشيفك الشخصي لمحادثات الذكاء الاصطناعي — يعمل بالكامل في متصفحك**
+
+<img width="2560" height="1600" alt="Screenshot 1" src="https://github.com/user-attachments/assets/5afdd849-d0a2-4f4a-a747-f760b109e155" />
+
+</div>
 
 ---
 
@@ -14,11 +18,15 @@ AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محا
 - إمكانية تغيير المنصة يدوياً
 - دعم استيراد ملفات متعددة
 
+<img width="2560" height="1600" alt="Screenshot 2" src="https://github.com/user-attachments/assets/63180cc6-09d5-49f0-b6b2-f985ac4bad84" />
+
 ### 🗂️ التنظيم
 - هيكل مجلدات متداخلة
 - وسوم ملونة للمحادثات
 - تثبيت المحادثات المهمة
 - بحث نصي كامل في جميع المحتويات
+
+<img width="2560" height="1600" alt="Screenshot 3" src="https://github.com/user-attachments/assets/dada9919-ac17-47f1-b672-3e7279aa82cc" />
 
 ### 💬 أدوات المحادثة
 - واجهة فقاعات دردشة جميلة
@@ -28,6 +36,10 @@ AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محا
 - تقييم بالنجوم (1–5)
 - ملاحظات لاصقة لكل محادثة
 - طي الرسائل الطويلة تلقائياً
+
+<img width="2560" height="1600" alt="Screenshot 4" src="https://github.com/user-attachments/assets/c688f372-3a58-4813-b632-47349e00ce06" />
+
+<img width="2560" height="1600" alt="Screenshot 5" src="https://github.com/user-attachments/assets/062fe6b3-aa62-40c6-abd9-1b6ddbec04be" />
 
 ### 📤 خيارات التصدير
 - Markdown
@@ -45,6 +57,10 @@ AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محا
 - خريطة حرارية للنشاط حسب الساعة
 - إحصائيات المحادثات
 
+<img width="2560" height="1600" alt="Screenshot 6" src="https://github.com/user-attachments/assets/c0a4154d-74a0-4f92-8f62-0168c4fa27dc" />
+
+<img width="2560" height="1600" alt="Screenshot 7" src="https://github.com/user-attachments/assets/641404af-c335-4d4d-90af-a181b27836ac" />
+
 ### 🔐 الخصوصية والأمان
 - جميع البيانات محفوظة محلياً (LocalStorage)
 - قفل التطبيق بكلمة مرور
@@ -59,6 +75,10 @@ AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محا
 - تحكم في حجم الخط والتباعد
 - خلفيات مخصصة
 
+<img width="2560" height="1600" alt="Screenshot 8" src="https://github.com/user-attachments/assets/9ba8e8ad-d6dd-4cef-a630-a6464b1b6d71" />
+
+<img width="2560" height="1600" alt="Screenshot 9" src="https://github.com/user-attachments/assets/c95b1d38-21d8-4c63-9426-896267de71d5" />
+
 ### ⚡ الإنتاجية
 - مؤقت بومودورو مدمج
 - وضع التركيز للقراءة بدون مشتتات
@@ -69,6 +89,12 @@ AI_JsonViewer هو تطبيق ويب يستورد وينظم ويؤرشف محا
 - مكتبة الأوامر
 - اختصارات لوحة مفاتيح
 - دعم اللغتين العربية والإنجليزية (RTL/LTR)
+
+<img width="2560" height="1600" alt="Screenshot 10" src="https://github.com/user-attachments/assets/6befac7d-dace-4e03-92b5-864a6e06637f" />
+
+<img width="2560" height="1600" alt="Screenshot 11" src="https://github.com/user-attachments/assets/6be23a02-7bac-4cfc-9791-a819cac473cc" />
+
+<img width="2560" height="1600" alt="Screenshot 12" src="https://github.com/user-attachments/assets/4cf6558e-8f6c-44a2-85a4-6f5b2b049c83" />
 
 ---
 
@@ -206,8 +232,10 @@ php -S localhost:8000
 
 ---
 
-**صُنع بـ ❤️ للمجتمع العربية**
+<div align="center">
 
----
+**صُنع بـ ❤️ للمجتمع العربي**
 
-📄 **الوثيقة الإنجليزية**: [README in English](https://github.com/FatehRamya/AI_JsonViewer/blob/9224108423dd2be6a6d7e282dca1f0957ff9f556/readmeEN.md)
+📄 **[README in English](https://github.com/FatehRamya/AI_JsonViewer/blob/9224108423dd2be6a6d7e282dca1f0957ff9f556/readmeEN.md)**
+
+</div>
